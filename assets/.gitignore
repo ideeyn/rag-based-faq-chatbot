@@ -1,0 +1,2 @@
+# Keep assets/ tracked for optional sanitized diagrams
+!.gitignore
